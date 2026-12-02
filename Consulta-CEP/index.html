@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Consulta de CEP</title>
+  <link rel="stylesheet" href="CEP.css">
+  <script src="CEP.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Consulta de CEP</h1>
+    <form id="consulta">
+      <label for="cep">CEP brasileiro</label>
+      <div class="busca">
+        <input id="cep" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="00000-000" aria-describedby="ajuda">
+        <button>Consultar</button>
+      </div>
+      <small id="ajuda">Digite os oito números, com ou sem hífen.</small>
+    </form>
+    <p id="mensagem" role="status"></p>
+    <section id="resultado" aria-label="Resultado da consulta" hidden>
+      <div id="dados"></div>
+      <button id="salvar" type="button">Salvar endereço</button>
+    </section>
+    <section aria-labelledby="titulo-salvos">
+      <h2 id="titulo-salvos">Endereços salvos</h2>
+      <div id="salvos"></div>
+    </section>
+  </main>
+</body>
+</html>
